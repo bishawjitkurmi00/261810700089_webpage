@@ -1,0 +1,73 @@
+/* general body styling */
+
+body{
+    font-family: Arial, sans-serif;
+    font-size:16px ;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f4f4f4;
+
+}
+
+/* header Styling */
+
+#main-header{
+    background-color: #263b73;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+
+}
+
+/* Event heading */
+
+h3{
+    color: hsl(210, 70%, 35%);
+
+}
+
+/* Event cards */
+
+.event-card{
+    border: 2px solid #263b73;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 15px;
+    background-color: white;
+}
+
+/* contact list */
+
+ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+li{
+    border-left: 4px solid #263b73;
+    padding: 10px;
+    margin: 10px 0;
+
+}
+
+/* buttons */
+
+button{
+    padding: 0.8em 1.5em;
+    border-radius: 8px;
+    border: none;
+    background-color:#263b73;
+    color: white;
+    margin: 10px;
+    cursor: pointer;
+
+
+}
+
+/* Button hove effect */
+
+button:hover{
+    background-color: #e67e22;
+    
+}

@@ -1,2 +1,17 @@
-# 261810700089_webpage
-HTNL and CSS web development assignment
+
+
+
+# CodeQuest Webpage
+
+**Name:** Bishawjit Kurmi
+
+**Registration Number:** 261810700089
+
+## About the Project
+
+This is a sample event webpage created using HTML and CSS. It includes event information, contact details, buttons, and styling.
+
+## Technologies Used
+- HTML
+- CSS
+- Font Awesome Icons
