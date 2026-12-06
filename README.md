@@ -27,3 +27,12 @@ This is a sample event webpage created using HTML and CSS. It includes event inf
 - index.html: Webpage structure
 - style.css: Webpage design and styling
 - screenshots: Assignment screenshots
+
+
+
+## Technologies Used
+- HTML5
+- CSS3
+
+## Learning Outcome
+I learned how to structure a webpage, apply CSS styling, use selectors, and understand the CSS box model.
