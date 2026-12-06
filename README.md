@@ -15,3 +15,15 @@ This is a sample event webpage created using HTML and CSS. It includes event inf
 - HTML
 - CSS
 - Font Awesome Icons
+
+
+
+
+
+
+
+## Project Files
+
+- index.html: Webpage structure
+- style.css: Webpage design and styling
+- screenshots: Assignment screenshots
